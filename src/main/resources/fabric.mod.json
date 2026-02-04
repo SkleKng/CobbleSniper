@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "gtssniper",
+	"version": "1.0.0",
+	"name": "GTS Sniper",
+	"description": "Auto-buy helper for Cobblemon GTS",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/gtssniper/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.gtssniper.GtsSniperClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.14.21",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
